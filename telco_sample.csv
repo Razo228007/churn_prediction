@@ -1,0 +1,201 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,InternetService,MonthlyCharges,TotalCharges,Churn
+CUST0000,Male,0,No,Yes,30,No,Fiber optic,112.08,411.47,Yes
+CUST0001,Female,1,No,No,17,Yes,Fiber optic,106.99,5674.04,Yes
+CUST0002,Male,0,Yes,No,62,No,No,71.88,7409.46,Yes
+CUST0003,Male,0,Yes,No,13,Yes,Fiber optic,79.13,1526.55,Yes
+CUST0004,Male,1,No,Yes,59,No,DSL,59.9,4586.77,No
+CUST0005,Female,0,No,Yes,19,Yes,Fiber optic,25.48,7332.36,No
+CUST0006,Male,1,No,Yes,49,Yes,No,53.52,368.17,No
+CUST0007,Male,1,No,No,12,No,No,100.29,5609.62,Yes
+CUST0008,Male,1,No,No,61,Yes,Fiber optic,20.46,2449.06,No
+CUST0009,Female,0,No,No,19,Yes,No,53.35,7402.73,No
+CUST0010,Male,0,Yes,Yes,9,Yes,DSL,59.82,7771.36,No
+CUST0011,Male,0,No,No,71,Yes,DSL,73.74,7559.71,Yes
+CUST0012,Male,0,No,No,28,Yes,Fiber optic,111.99,3846.29,Yes
+CUST0013,Male,0,Yes,No,52,Yes,Fiber optic,54.63,6910.14,Yes
+CUST0014,Female,0,Yes,No,16,No,Fiber optic,54.7,6771.94,Yes
+CUST0015,Male,0,Yes,Yes,69,Yes,No,93.75,2620.89,No
+CUST0016,Female,1,Yes,Yes,12,Yes,DSL,65.22,6648.43,No
+CUST0017,Female,0,No,No,25,No,DSL,42.46,392.36,No
+CUST0018,Female,1,No,Yes,52,No,No,65.24,4810.53,No
+CUST0019,Male,0,No,Yes,53,No,DSL,34.09,1917.07,Yes
+CUST0020,Female,0,No,No,23,No,Fiber optic,37.64,1052.48,Yes
+CUST0021,Male,0,No,No,16,No,Fiber optic,69.84,707.93,Yes
+CUST0022,Female,1,No,Yes,57,No,Fiber optic,61.89,5600.68,No
+CUST0023,Female,1,Yes,No,39,No,DSL,111.48,2785.01,Yes
+CUST0024,Female,1,No,Yes,53,Yes,Fiber optic,56.24,5825.66,Yes
+CUST0025,Female,1,Yes,No,42,Yes,No,78.06,616.32,No
+CUST0026,Female,0,Yes,Yes,58,No,No,83.23,2590.79,No
+CUST0027,Female,1,No,No,39,Yes,DSL,21.31,4361.98,Yes
+CUST0028,Female,0,Yes,Yes,14,Yes,No,86.35,6346.71,Yes
+CUST0029,Female,0,No,Yes,5,Yes,No,37.8,2618.14,Yes
+CUST0030,Male,1,Yes,Yes,35,No,DSL,116.11,5044.54,Yes
+CUST0031,Male,1,No,No,18,No,Fiber optic,34.87,7099.22,Yes
+CUST0032,Female,1,Yes,Yes,9,Yes,Fiber optic,61.46,4965.32,Yes
+CUST0033,Female,1,No,Yes,58,No,Fiber optic,28.53,1940.38,No
+CUST0034,Female,1,No,No,17,Yes,DSL,119.69,292.77,No
+CUST0035,Male,1,No,No,7,Yes,No,70.22,6973.78,No
+CUST0036,Female,1,No,Yes,46,Yes,Fiber optic,79.54,268.03,Yes
+CUST0037,Male,1,No,Yes,13,Yes,Fiber optic,26.71,7010.14,No
+CUST0038,Male,0,Yes,No,40,No,DSL,95.0,4278.6,Yes
+CUST0039,Male,1,Yes,No,42,No,Fiber optic,40.99,7518.63,Yes
+CUST0040,Male,1,Yes,No,9,No,DSL,109.81,6410.39,No
+CUST0041,Male,0,No,No,50,Yes,No,40.51,7983.68,Yes
+CUST0042,Female,1,Yes,No,27,No,DSL,39.07,2870.62,Yes
+CUST0043,Female,0,No,Yes,66,Yes,DSL,23.65,6160.79,No
+CUST0044,Female,0,No,No,5,No,DSL,67.21,3275.25,No
+CUST0045,Female,1,Yes,Yes,29,Yes,DSL,76.48,3891.02,No
+CUST0046,Female,0,Yes,Yes,37,Yes,No,26.57,5057.29,Yes
+CUST0047,Male,0,No,Yes,38,Yes,No,97.55,7002.05,No
+CUST0048,Female,0,Yes,No,8,No,Fiber optic,65.33,7874.26,No
+CUST0049,Female,0,No,Yes,65,No,No,72.44,6169.36,Yes
+CUST0050,Male,1,No,Yes,17,No,No,64.08,3400.36,No
+CUST0051,Female,0,No,No,71,No,Fiber optic,60.08,3428.72,No
+CUST0052,Male,1,No,Yes,45,Yes,No,75.96,5926.9,No
+CUST0053,Female,0,No,Yes,4,No,DSL,35.52,1986.34,Yes
+CUST0054,Male,0,Yes,No,36,No,DSL,38.19,972.75,Yes
+CUST0055,Female,0,Yes,Yes,70,Yes,Fiber optic,106.18,2901.52,Yes
+CUST0056,Female,0,No,Yes,31,Yes,Fiber optic,114.61,2369.19,Yes
+CUST0057,Male,1,No,Yes,19,Yes,Fiber optic,57.33,2440.83,No
+CUST0058,Male,1,Yes,No,61,No,DSL,47.07,1945.5,Yes
+CUST0059,Male,0,Yes,No,54,Yes,No,84.4,432.54,Yes
+CUST0060,Male,0,No,No,39,Yes,DSL,60.87,241.2,No
+CUST0061,Male,1,Yes,Yes,19,Yes,Fiber optic,22.54,7903.01,No
+CUST0062,Male,0,No,Yes,39,No,No,35.62,3479.41,No
+CUST0063,Male,0,Yes,No,67,Yes,No,91.6,3136.18,Yes
+CUST0064,Male,0,No,Yes,45,No,DSL,85.89,5469.21,Yes
+CUST0065,Female,1,Yes,Yes,13,No,Fiber optic,22.71,1824.21,Yes
+CUST0066,Female,1,No,No,58,Yes,DSL,42.2,7604.69,No
+CUST0067,Male,1,Yes,No,20,Yes,No,43.11,6312.13,No
+CUST0068,Female,0,Yes,Yes,61,No,DSL,87.19,806.35,Yes
+CUST0069,Female,0,No,Yes,39,Yes,DSL,21.97,3398.89,No
+CUST0070,Female,1,Yes,Yes,1,Yes,Fiber optic,30.41,7045.03,No
+CUST0071,Female,1,No,No,3,No,Fiber optic,99.99,7563.38,No
+CUST0072,Male,1,Yes,No,62,No,No,37.85,3792.47,Yes
+CUST0073,Female,1,No,No,63,Yes,DSL,85.27,4945.95,No
+CUST0074,Male,0,Yes,No,25,No,DSL,43.82,1419.57,No
+CUST0075,Female,1,No,Yes,56,Yes,DSL,29.94,7930.23,Yes
+CUST0076,Female,0,Yes,No,33,Yes,No,44.32,1930.21,Yes
+CUST0077,Female,1,No,No,38,Yes,No,92.23,7547.58,No
+CUST0078,Male,0,Yes,No,6,No,Fiber optic,105.57,5232.21,No
+CUST0079,Female,1,No,No,58,Yes,Fiber optic,103.02,4901.12,Yes
+CUST0080,Male,1,No,No,44,Yes,Fiber optic,59.72,4150.24,Yes
+CUST0081,Female,1,No,Yes,45,Yes,DSL,86.81,1922.29,No
+CUST0082,Male,1,Yes,Yes,32,No,DSL,40.5,1494.57,No
+CUST0083,Female,0,No,No,45,No,Fiber optic,49.31,1841.84,No
+CUST0084,Male,1,Yes,Yes,61,No,DSL,109.63,1572.86,No
+CUST0085,Male,0,No,No,47,No,Fiber optic,21.3,6258.72,Yes
+CUST0086,Female,0,Yes,No,21,No,No,28.55,2865.99,No
+CUST0087,Male,0,No,Yes,36,Yes,Fiber optic,40.79,556.96,No
+CUST0088,Female,0,Yes,Yes,19,No,No,22.65,7755.91,Yes
+CUST0089,Female,1,Yes,No,20,No,DSL,38.14,7081.91,No
+CUST0090,Female,0,No,No,57,No,Fiber optic,78.3,7429.24,Yes
+CUST0091,Female,0,Yes,No,18,Yes,DSL,62.14,7959.77,No
+CUST0092,Female,0,Yes,Yes,47,No,No,109.27,1473.77,No
+CUST0093,Female,1,No,No,49,No,No,101.74,3230.31,Yes
+CUST0094,Female,1,Yes,No,14,Yes,No,54.18,6090.08,Yes
+CUST0095,Female,1,Yes,No,15,No,DSL,45.94,5598.56,No
+CUST0096,Female,1,Yes,Yes,31,Yes,DSL,57.97,1315.78,No
+CUST0097,Female,0,No,No,1,Yes,DSL,79.03,6545.08,No
+CUST0098,Female,0,Yes,No,54,Yes,DSL,46.81,1873.08,Yes
+CUST0099,Male,1,No,Yes,3,Yes,No,82.41,1868.16,No
+CUST0100,Male,0,Yes,No,16,Yes,No,60.94,4342.1,Yes
+CUST0101,Female,0,Yes,No,57,No,Fiber optic,75.2,4784.23,Yes
+CUST0102,Female,0,Yes,Yes,12,Yes,Fiber optic,63.61,4682.68,No
+CUST0103,Female,1,No,No,16,Yes,DSL,49.45,822.75,Yes
+CUST0104,Female,1,Yes,Yes,24,No,No,114.85,7031.94,No
+CUST0105,Female,0,Yes,Yes,28,Yes,No,96.36,2198.24,No
+CUST0106,Female,1,No,No,8,No,No,34.01,1123.17,No
+CUST0107,Female,1,Yes,No,36,No,Fiber optic,106.85,7121.11,No
+CUST0108,Female,1,No,No,8,No,Fiber optic,68.74,7649.65,No
+CUST0109,Male,1,No,No,58,Yes,No,109.46,6910.81,Yes
+CUST0110,Female,1,Yes,Yes,60,Yes,No,99.99,6495.18,Yes
+CUST0111,Male,0,No,No,50,Yes,No,62.52,5276.41,No
+CUST0112,Female,1,Yes,Yes,28,No,Fiber optic,22.25,4451.77,No
+CUST0113,Female,0,No,No,41,Yes,No,46.87,787.2,Yes
+CUST0114,Male,0,No,No,64,Yes,No,74.16,3326.78,Yes
+CUST0115,Female,1,Yes,No,27,Yes,DSL,83.35,3044.24,Yes
+CUST0116,Male,0,No,Yes,63,No,DSL,45.79,2152.05,Yes
+CUST0117,Female,0,No,No,17,No,Fiber optic,33.94,5815.02,No
+CUST0118,Female,0,No,No,33,Yes,No,103.49,4017.42,No
+CUST0119,Male,1,No,No,29,Yes,No,118.44,740.27,Yes
+CUST0120,Female,1,No,No,13,Yes,DSL,72.57,1839.45,No
+CUST0121,Male,0,Yes,Yes,46,Yes,Fiber optic,37.17,5497.74,Yes
+CUST0122,Female,1,No,No,35,No,DSL,47.23,701.43,No
+CUST0123,Male,1,Yes,Yes,6,No,DSL,21.84,6824.53,Yes
+CUST0124,Male,1,No,Yes,69,No,DSL,111.43,4011.66,No
+CUST0125,Female,1,Yes,Yes,47,No,DSL,31.78,3896.63,Yes
+CUST0126,Female,0,Yes,Yes,25,Yes,No,77.65,4780.02,Yes
+CUST0127,Male,0,No,Yes,66,Yes,No,47.41,6614.98,No
+CUST0128,Female,1,No,Yes,10,Yes,DSL,75.42,2847.69,Yes
+CUST0129,Female,1,No,No,56,No,Fiber optic,85.14,5456.33,No
+CUST0130,Female,0,Yes,Yes,30,Yes,Fiber optic,102.97,4569.28,No
+CUST0131,Male,0,No,Yes,5,No,Fiber optic,40.64,2209.52,Yes
+CUST0132,Male,1,Yes,Yes,33,No,Fiber optic,21.1,7041.18,No
+CUST0133,Male,0,Yes,No,65,Yes,DSL,33.69,6399.67,No
+CUST0134,Male,1,Yes,No,18,Yes,No,110.0,5301.77,No
+CUST0135,Male,1,No,Yes,49,Yes,Fiber optic,107.39,6819.6,No
+CUST0136,Male,0,No,No,11,No,DSL,79.74,6951.62,No
+CUST0137,Male,0,Yes,Yes,26,Yes,Fiber optic,80.05,5696.07,Yes
+CUST0138,Male,1,Yes,Yes,63,No,Fiber optic,86.5,6712.41,No
+CUST0139,Male,1,No,No,59,Yes,DSL,37.54,5610.02,No
+CUST0140,Female,0,Yes,Yes,27,No,No,111.44,5473.11,No
+CUST0141,Male,1,No,No,49,No,No,61.88,4987.03,No
+CUST0142,Female,0,Yes,No,33,Yes,DSL,58.31,6046.46,No
+CUST0143,Female,1,No,Yes,1,No,No,71.89,1352.98,Yes
+CUST0144,Female,0,Yes,Yes,21,No,DSL,24.7,7058.88,No
+CUST0145,Male,0,No,No,55,Yes,DSL,36.63,6987.56,Yes
+CUST0146,Male,0,Yes,Yes,6,No,DSL,93.8,331.05,Yes
+CUST0147,Male,1,No,Yes,69,Yes,No,28.28,6623.95,Yes
+CUST0148,Male,1,No,Yes,5,No,DSL,80.32,1118.07,Yes
+CUST0149,Female,0,Yes,No,3,Yes,Fiber optic,44.53,2747.44,No
+CUST0150,Male,1,Yes,No,53,Yes,No,58.93,5973.72,Yes
+CUST0151,Male,0,No,Yes,23,No,No,48.87,1370.0,Yes
+CUST0152,Male,0,Yes,No,53,No,No,55.57,6561.94,No
+CUST0153,Male,1,No,No,37,No,No,91.9,6673.86,No
+CUST0154,Male,1,Yes,No,17,No,Fiber optic,49.71,4109.0,No
+CUST0155,Female,0,No,No,1,No,No,76.64,150.45,Yes
+CUST0156,Male,1,No,No,51,Yes,No,67.61,2367.6,No
+CUST0157,Female,1,No,Yes,45,No,DSL,86.37,4973.72,No
+CUST0158,Male,0,No,Yes,4,Yes,No,113.68,7851.37,Yes
+CUST0159,Female,0,No,Yes,62,Yes,Fiber optic,93.26,5091.33,No
+CUST0160,Male,1,No,No,65,No,Fiber optic,41.49,2152.45,No
+CUST0161,Male,0,Yes,No,32,Yes,Fiber optic,23.12,5108.65,No
+CUST0162,Female,0,Yes,Yes,34,Yes,Fiber optic,46.23,4365.88,No
+CUST0163,Female,1,Yes,No,39,Yes,No,79.51,6260.78,Yes
+CUST0164,Female,0,No,Yes,26,Yes,No,25.14,945.15,No
+CUST0165,Male,0,No,Yes,34,No,Fiber optic,69.64,6112.12,No
+CUST0166,Female,1,No,Yes,54,Yes,Fiber optic,79.68,4376.01,Yes
+CUST0167,Male,1,No,No,3,No,No,53.42,7707.64,No
+CUST0168,Male,0,Yes,No,50,No,Fiber optic,97.09,2800.79,Yes
+CUST0169,Female,0,Yes,Yes,12,Yes,DSL,30.66,5097.71,No
+CUST0170,Female,1,No,Yes,65,No,Fiber optic,27.51,7463.02,Yes
+CUST0171,Male,1,Yes,Yes,54,No,Fiber optic,92.82,909.83,Yes
+CUST0172,Male,1,Yes,Yes,5,No,DSL,69.55,7504.11,Yes
+CUST0173,Female,1,No,No,57,Yes,DSL,88.84,5534.3,Yes
+CUST0174,Female,0,Yes,No,17,No,No,63.48,635.91,No
+CUST0175,Female,1,No,Yes,47,No,No,44.64,2477.61,Yes
+CUST0176,Male,1,Yes,Yes,23,No,DSL,101.91,5694.56,No
+CUST0177,Male,0,No,No,14,Yes,DSL,99.94,632.07,Yes
+CUST0178,Male,1,No,No,66,No,No,89.47,4699.15,Yes
+CUST0179,Male,0,No,Yes,51,Yes,Fiber optic,47.21,2832.48,Yes
+CUST0180,Male,1,No,Yes,38,Yes,DSL,79.02,5005.23,No
+CUST0181,Male,1,Yes,Yes,64,Yes,No,56.1,461.36,Yes
+CUST0182,Female,1,No,No,38,Yes,Fiber optic,29.16,6985.14,No
+CUST0183,Male,0,No,No,50,Yes,DSL,111.73,7790.56,No
+CUST0184,Male,0,No,No,30,Yes,Fiber optic,33.68,7754.14,No
+CUST0185,Male,1,Yes,Yes,51,No,No,115.02,6022.25,No
+CUST0186,Female,0,No,Yes,63,Yes,DSL,64.6,1127.68,No
+CUST0187,Male,0,Yes,No,52,No,Fiber optic,38.51,6090.28,No
+CUST0188,Male,0,No,No,38,No,DSL,74.19,294.24,No
+CUST0189,Female,0,Yes,Yes,30,Yes,Fiber optic,107.29,274.78,No
+CUST0190,Male,0,Yes,No,51,No,No,93.22,2656.52,No
+CUST0191,Male,0,No,No,5,No,No,100.66,3960.28,Yes
+CUST0192,Male,1,Yes,Yes,29,No,DSL,85.88,6186.22,Yes
+CUST0193,Male,1,No,No,4,No,Fiber optic,89.23,5498.03,Yes
+CUST0194,Male,0,No,Yes,10,Yes,DSL,104.92,3622.63,Yes
+CUST0195,Female,1,No,Yes,56,No,DSL,44.97,2261.65,Yes
+CUST0196,Female,1,Yes,Yes,17,Yes,Fiber optic,68.94,7977.28,No
+CUST0197,Female,1,Yes,Yes,17,No,Fiber optic,42.12,3466.83,No
+CUST0198,Male,1,No,Yes,69,No,Fiber optic,118.77,3665.96,No
+CUST0199,Male,0,No,Yes,34,Yes,No,114.41,1392.63,No
